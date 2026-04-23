@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GetSmart — Главная</title>
+  <!-- Шрифты -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Общие стили -->
+  <link rel="stylesheet" href="css/common.css">
+  <!-- Стили главной страницы -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <div class="header__logo text-gradient">GetSmart</div>
+      <nav class="header__nav">
+        <a href="main_page.html" class="header__nav-link">Главная</a>
+        <a href="#catalog" class="header__nav-link">Каталог</a>
+        <a href="#faq" class="header__nav-link">FAQ</a>
+        <a href="#contacts" class="header__nav-link">Контакты</a>
+      </nav>
+      <div class="header__auth">
+        <a class="header__auth-btn btn-outline" data-modal="login">Войти</a>
+        <a class="header__auth-btn btn" data-modal="register">Регистрация</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title"><span class="text-gradient">Образование, <br>доступное 24/7</span></h1>
+          <p class="hero__subtitle">Государственная аккредитация, современная онлайн-платформа, практико-ориентированные курсы, доступ к библиотеке после обучения, поддержка кураторов.</p>
+          <a href="#" class="btn">Начать обучение →</a>
+        </div>
+        <div class="hero__image">
+          <img src="img/Group 33 1.png" alt="Студенты">
+        </div>
+      </section>
+    </div>
+
+    <section class="section-full features">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают нас</h2>
+        <div class="features__grid">
+          <div class="feature-card">
+            <img src="icon/Гос.акредетация.png" alt="">
+            <h3 class="feature-card__title">Гос. аккредитация</h3>
+            <ul class="feature-card__list">
+              <li>Дипломы государственного образца</li>
+            </ul>
+          </div>
+          <div class="feature-card">
+            <img src="icon/Современная онпл.png" alt="">
+            <h3 class="feature-card__title">Современная онлайн-платформа</h3>
+            <ul class="feature-card__list">
+              <li>Интерактивные лекции, тесты</li>
+            </ul>
+          </div>
+          <div class="feature-card">
+            <img src="icon/Практика.png" alt="">
+            <h3 class="feature-card__title">Практико-ориентированные курсы</h3>
+            <ul class="feature-card__list">
+              <li>Кейсы от экспертов</li>
+            </ul>
+          </div>
+          <div class="feature-card">
+            <img src="icon/Помощь.png" alt="">
+            <h3 class="feature-card__title">Поддержка кураторов</h3>
+            <ul class="feature-card__list">
+              <li>24/7 помощь</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="directions">
+        <h2 class="section-title">Направления обучения</h2>
+        <div class="directions__grid">
+          <div class="direction-card">
+            <img src="icon/Проф. переподготовка.png" alt="">
+            <h3 class="direction-card__title">Проф. переподготовка</h3>
+          </div>
+          <div class="direction-card">
+            <img src="icon/Повышение квалификации.png" alt="">
+            <h3 class="direction-card__title">Повышение квалификации</h3>
+          </div>
+          <div class="direction-card">
+            <img src="icon/Высшее обр.png" alt="">
+            <h3 class="direction-card__title">Высшее образование</h3>
+          </div>
+          <div class="direction-card">
+            <img src="icon/Доп. обр.png" alt="">
+            <h3 class="direction-card__title">Доп. образование</h3>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Каталог курсов с id -->
+    <section class="section-full catalog" id="catalog">
+      <div class="container">
+        <div class="catalog__header">
+          <h2 class="section-title">Каталог курсов</h2>
+        </div>
+        <div class="catalog__grid">
+          <div class="course-card">
+            <img src="img/image 11.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Антон Захаров</div>
+              <h3 class="course-card__title">AI & Machine Learning</h3>
+              <div class="course-card__meta">
+                <span>160 часов</span>
+                <span class="course-card__rating">⭐ 4.9</span>
+              </div>
+              <div class="course-card__price">49 900 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+          <div class="course-card">
+            <img src="img/image 11-2.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Макар Лединский</div>
+              <h3 class="course-card__title">Full-Stack Development</h3>
+              <div class="course-card__meta">
+                <span>280 часов</span>
+                <span class="course-card__rating">⭐ 5.0</span>
+              </div>
+              <div class="course-card__price">59 500 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+          <div class="course-card">
+            <img src="img/image 11-3.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Евгений Заблудный</div>
+              <h3 class="course-card__title">Data Science Master</h3>
+              <div class="course-card__meta">
+                <span>320 часов</span>
+                <span class="course-card__rating">⭐ 4.8</span>
+              </div>
+              <div class="course-card__price">67 000 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+          <div class="course-card">
+            <img src="img/image 11-4.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Александр Корнилов</div>
+              <h3 class="course-card__title">UX/UI Design Pro</h3>
+              <div class="course-card__meta">
+                <span>120 часов</span>
+                <span class="course-card__rating">⭐ 4.6</span>
+              </div>
+              <div class="course-card__price">52 200 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+          <div class="course-card">
+            <img src="img/image 11-5.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Сергей Антонов</div>
+              <h3 class="course-card__title">Digital Marketing</h3>
+              <div class="course-card__meta">
+                <span>180 часов</span>
+                <span class="course-card__rating">⭐ 4.9</span>
+              </div>
+              <div class="course-card__price">29 900 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+          <div class="course-card">
+            <img src="img/image 11-6.png" alt="">
+            <div class="course-card__content">
+              <div class="course-card__author">Антон Захаров</div>
+              <h3 class="course-card__title">Cybersecurity</h3>
+              <div class="course-card__meta">
+                <span>240 часов</span>
+                <span class="course-card__rating">⭐ 4.7</span>
+              </div>
+              <div class="course-card__price">69 900 ₽</div>
+              <a href="#" class="btn" style="display:block; text-align:center;">Записаться</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="knowledge">
+        <h2 class="section-title">База знаний</h2>
+        <h3 style="font-size: 32px; margin-bottom: 30px;">Гайды по поступлению и профессиям</h3>
+        <div class="knowledge__grid">
+          <div class="knowledge-card">
+            <div class="knowledge-card__image"><img src="img/Фото ИИ.png" alt=""></div>
+            <div class="knowledge-card__content">
+              <div class="knowledge-card__tag">Поступление</div>
+              <h3 class="knowledge-card__title">Как поступить в вуз онлайн</h3>
+              <div class="knowledge-card__meta">5 минут</div>
+              <a href="https://www.gosuslugi.ru/vuzonline" class="btn-outline" style="padding:8px 24px;">Читать</a>
+            </div>
+          </div>
+          <div class="knowledge-card">
+            <div class="knowledge-card__image"><img src="img/Фото Git.png" alt=""></div>
+            <div class="knowledge-card__content">
+              <div class="knowledge-card__tag">Профессии</div>
+              <h3 class="knowledge-card__title">Карьера в Digital-маркетинге</h3>
+              <div class="knowledge-card__meta">12 минут</div>
+              <a href="https://vc.ru/marketing/87921-kak-nachat-kareru-v-digital-marketinge?ysclid=mo9w26u5rn365073050" class="btn-outline" style="padding:8px 24px;">Читать</a>
+            </div>
+          </div>
+          <div class="knowledge-card">
+            <div class="knowledge-card__image"><img src="img/Фото Git-2.png" alt=""></div>
+            <div class="knowledge-card__content">
+              <div class="knowledge-card__tag">Профессии</div>
+              <h3 class="knowledge-card__title">Data Scientist: что нужно знать</h3>
+              <div class="knowledge-card__meta">9 минут</div>
+              <a href="https://practicum.yandex.ru/data-scientist/?utm_source=yandex&utm_medium=cpc&utm_campaign=Yan_Sch_RF_Data_dataSc_b2c_Gener_Regular_highConv-direct-boost-2_460&utm_content=sty_search:s_none:cid_701533416:gid_5613110862:kw_основы%20data%20science:pid_56363043260:aid_17139002616:crid_0:rid_56363043260:p_1:pty_premium:mty_syn:mkw_:dty_desktop:cgcid_0:rn_Нижний%20Новгород:rid_47&utm_term=основы%20data%20science&etext=2202.6y0fYTFwcJXIme7ucj28vzGz_Gzx10dQ4Ush0ETg3YoXI4atG5npIfbJQ7Ru6zOFbmluamx5enRxZHZ0ZnltcA.e8a44d45d4fde013e5145535c84fde5d7195d34e&yclid=15611161822202167295" class="btn-outline" style="padding:8px 24px;">Читать</a>
+            </div>
+          </div>
+        </div>
+        <div class="glossary-title">Глоссарий терминов</div>
+        <div class="glossary-grid">
+          <div class="glossary-item"><strong>Data Science</strong> – наука о данных</div>
+          <div class="glossary-item"><strong>Scrum</strong> – фреймворк для управления проектами</div>
+          <div class="glossary-item"><strong>UX/UI</strong> – пользовательский опыт и интерфейс</div>
+          <div class="glossary-item"><strong>Backend</strong> – серверная часть приложения</div>
+          <div class="glossary-item"><strong>DevOps</strong> – методология разработки</div>
+          <div class="glossary-item"><strong>Frontend</strong> – клиентская часть приложения</div>
+          <div class="glossary-item"><strong>Agile</strong> – гибкая методология управления</div>
+          <div class="glossary-item"><strong>API</strong> – интерфейс программирования приложений</div>
+        </div>
+        <div class="glossary-title">Архив вебинаров</div>
+        <div class="webinar-grid">
+          <div class="webinar-card">
+            <div class="webinar-thumb"><img src="img/Фото ИИ.png"></div>
+            <div class="webinar-body">
+              <div class="webinar-title">Введение в ИИ</div>
+              <div class="webinar-meta">Анатолий Лаурен | 45 минут</div>
+              <a href="https://yandex.ru/video/preview/3935299829187407868" class="btn-outline" style="padding:8px 24px;">Смотреть</a>
+            </div>
+          </div>
+          <div class="webinar-card">
+            <div class="webinar-thumb"><img src="img/Фото Git — копия.png" alt=""></div>
+            <div class="webinar-body">
+              <div class="webinar-title">Как писать чистый код</div>
+              <div class="webinar-meta">Матвей Лединский | 1 час</div>
+              <a href="https://yandex.ru/video/preview/1160228751083246385" class="btn-outline" style="padding:8px 24px;">Смотреть</a>
+            </div>
+          </div>
+          <div class="webinar-card">
+            <div class="webinar-thumb"><img src="img/Фото Git-2 — копия.png" alt=""></div>
+            <div class="webinar-body">
+              <div class="webinar-title">Введение в Git</div>
+              <div class="webinar-meta">Лариса Иванова | 2 часа</div>
+              <a href="https://yandex.ru/video/preview/7806513683081671816" class="btn-outline" style="padding:8px 24px;">Смотреть</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="news">
+        <h2 class="section-title">Новости и блог</h2>
+        <div class="news__grid">
+          <div class="news-card">
+            <div class="news-card__date">15 мая 2026</div>
+            <h3 class="news-card__title">Новый курс по AI</h3>
+            <p class="news-card__desc">Старт набора на программу «Искусственный интеллект»</p>
+            <a href="#" class="btn-outline" style="padding:8px 24px;">Подробнее</a>
+          </div>
+          <div class="news-card">
+            <div class="news-card__date">23 мая 2026</div>
+            <h3 class="news-card__title">Вебинар с экспертом</h3>
+            <p class="news-card__desc">Бесплатный вебинар по Data Science</p>
+            <a href="#" class="btn-outline" style="padding:8px 24px;">Подробнее</a>
+          </div>
+          <div class="news-card">
+            <div class="news-card__date">11 июня 2026</div>
+            <h3 class="news-card__title">Обновление платформы</h3>
+            <p class="news-card__desc">Новые инструменты для студентов</p>
+            <a href="#" class="btn-outline" style="padding:8px 24px;">Подробнее</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- FAQ с id -->
+    <section class="section-full faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">Часто задаваемые вопросы</h2>
+        <div class="faq__wrapper">
+          <div class="faq__image">
+            <div class="faq__image-placeholder"><img src="img/image 15.png" alt=""></div>
+          </div>
+          <div class="faq__content">
+            <div class="faq-accordion-item">
+              <div class="faq-question" onclick="toggleAccordion(this)">
+                <h3>Как начать обучение?</h3>
+                <span class="faq-icon"><img src="icon/Group 31-2.png" alt=""></span>
+              </div>
+              <div class="faq-answer">
+                <p>Регистрация → выбор программы → оплата → доступ к личному кабинету в течение часа.</p>
+              </div>
+            </div>
+            <div class="faq-accordion-item">
+              <div class="faq-question" onclick="toggleAccordion(this)">
+                <h3>Как проходит аттестация?</h3>
+                <span class="faq-icon"><img src="icon/Group 31-2.png" alt=""></span>
+              </div>
+              <div class="faq-answer">
+                <p>Онлайн-тестирование или защита проекта.</p>
+              </div>
+            </div>
+            <div class="faq-accordion-item">
+              <div class="faq-question" onclick="toggleAccordion(this)">
+                <h3>Выдается ли диплом государственного образца?</h3>
+                <span class="faq-icon"><img src="icon/Group 31-2.png" alt=""></span>
+              </div>
+              <div class="faq-answer">
+                <p>Да, диплом с внесением в ФИС ФРДО.</p>
+              </div>
+            </div>
+            <div class="faq-accordion-item">
+              <div class="faq-question" onclick="toggleAccordion(this)">
+                <h3>Можно ли учиться с мобильного телефона?</h3>
+                <span class="faq-icon"><img src="icon/Group 31-2.png" alt=""></span>
+              </div>
+              <div class="faq-answer">
+                <p>Нет, обучение с телефона не предусмотрено.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты с id -->
+    <div class="container">
+      <section class="contacts" id="contacts">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contacts__wrapper">
+          <div class="contacts__info">
+            <div class="contacts__address">
+              <img src="icon/address 1.png" alt="">г. Тольятти, ул. Победы, 7.
+            </div>
+            <div class="contacts__phone">
+              <img src="icon/phone 1.png" alt="">+7 962 025-55-17
+            </div>
+            <div class="contacts__email">
+              <img src="icon/mail 1.png" alt="">info@tltpro.org
+            </div>
+            <button class="contacts__btn" data-modal="support">Написать в поддержку</button>
+          </div>
+          <div class="contacts__map">
+            <iframe src="https://yandex.ru/map-widget/v1/?ll=49.418526%2C53.507000&z=16&pt=49.418526,53.507000,pm2rdm&text=Тольятти, ул. Победы, 7" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__columns">
+        <div class="footer__brand">
+          <div class="footer__brand-title">GetSmart</div>
+          <div class="footer__brand-desc">Образовательная платформа нового поколения. Мы меняем подход к обучению, делая его доступным, интерактивным и эффективным.</div>
+        </div>
+        <div>
+          <div class="footer__links-title">Быстрые ссылки</div>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="main_page.html" style="color:inherit; text-decoration:none;">Главная</a></li>
+            <li class="footer__links-item"><a href="#catalog" style="color:inherit; text-decoration:none;">Каталог курсов</a></li>
+            <li class="footer__links-item"><a href="#faq" style="color:inherit; text-decoration:none;">FAQ</a></li>
+            <li class="footer__links-item"><a href="#contacts" style="color:inherit; text-decoration:none;">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer__subscribe">
+          <div class="footer__subscribe-title">Подписка на новости</div>
+          <div class="footer__subscribe-text">Получайте актуальные новости и специальные предложения</div>
+          <div class="footer__form">
+            <input type="email" class="footer__input" placeholder="Ваш email..">
+            <button class="footer__button">Подписаться</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__copyright">© 2026 GetSmart. Все права защищены. Образовательная лицензия №123456</div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна (структура) -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card" id="authModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Vector.png" alt="">
+      </div>
+      <h2>Вход в личный кабинет</h2>
+      <div class="tabs">
+        <button class="tab active" id="tab-login" onclick="switchTab('login')">Вход</button>
+        <button class="tab" id="tab-reg" onclick="switchTab('reg')">Регистрация</button>
+      </div>
+      <div class="form" id="form-login">
+        <input type="email" id="login-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="login-pass" placeholder="Введите пароль..." autocomplete="current-password">
+        <div class="msg" id="login-msg"></div>
+        <button class="btn" onclick="doLogin()">Войти</button>
+      </div>
+      <div class="form hidden" id="form-reg">
+        <input type="text" id="reg-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="reg-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="reg-pass" placeholder="Придумайте пароль..." autocomplete="new-password">
+        <select id="reg-role">
+          <option value="student">Студент</option>
+          <option value="teacher">Преподаватель</option>
+          <option value="admin">Администратор</option>
+        </select>
+        <div class="msg" id="reg-msg"></div>
+        <button class="btn" onclick="doRegister()">Зарегистрироваться</button>
+      </div>
+    </div>
+
+    <div class="modal-card" id="supportModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Group.png" alt="">
+      </div>
+      <h2>Служба поддержки</h2>
+      <div class="form">
+        <input type="text" id="sup-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="sup-email" placeholder="Введите email..." autocomplete="email">
+        <textarea id="sup-text" placeholder="Введите текст..."></textarea>
+        <div class="msg" id="sup-msg"></div>
+        <button class="btn" onclick="doSupport()">Отправить</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalToast"></div>
+
+  <!-- Скрипты -->
+  <script src="js/accordion.js"></script>
+  <script src="js/modal.js"></script>
+</body>
+</html>

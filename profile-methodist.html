@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Профиль методиста — GetSmart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/profile-methodist.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <div class="header__logo text-gradient">GetSmart</div>
+      <nav class="header__nav">
+        <a href="main_page.html" class="header__nav-link">Главная</a>
+        <a href="main_page.html#catalog" class="header__nav-link">Каталог</a>
+        <a href="main_page.html#faq" class="header__nav-link">FAQ</a>
+        <a href="main_page.html#contacts" class="header__nav-link">Контакты</a>
+      </nav>
+      <div class="header__auth">
+        <span class="header__user">Алена Лобанова</span>
+        <a class="header__auth-btn btn-outline" href="main_page.html">Выйти</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Профиль -->
+    <section class="profile-card">
+      <div class="profile-card__avatar" role="img" aria-label="Фото профиля"><img src="img/image 17 — копия 2.png" alt=""></div>
+      <div class="profile-card__info">
+        <h1 class="profile-card__name">Алена Лобанова</h1>
+        <p class="profile-card__role">Методист, управление</p>
+      </div>
+    </section>
+
+    <!-- Одна колонка на всю ширину -->
+    <div class="single-column">
+      <!-- Конструктор -->
+      <section class="card">
+        <div class="card__header">
+          <img src="icon/box 1.png" alt="">
+          <h2 class="card__title">Конструктор курса: «AI & Machine Learning»</h2>
+        </div>
+        <div class="course-builder__meta">
+          <span class="badge">Модулей: 4/8</span>
+          <span class="badge">Тестов: 2</span>
+          <span class="badge">Файлов: 5</span>
+          <span class="badge badge--primary">+ Новый модуль</span>
+          <span class="badge badge--outline">+ Добавить урок</span>
+        </div>
+        <div class="module">
+          <div class="module__title">
+            <img src="icon/Page-1.png" alt="">
+            <span class="module__name">Модуль 1. Введение в AI</span>
+            <span class="module__status module__status--published">(Опубликован)</span>
+          </div>
+          <div class="module__content">
+            <div class="lesson-item">📄 Файл: «Презентация_вводная.pdf»</div>
+            <div class="lesson-item">📝 Текст: «Глоссарий терминов»</div>
+            <div class="lesson-item">🎥 Видео: «Что такое нейросети?» (12:30)</div>
+          </div>
+        </div>
+        <div class="module">
+          <div class="module__title">
+            <img src="icon/Page-1.png" alt="">
+            <span class="module__name">Модуль 2. Python для DS</span>
+            <span class="module__status module__status--draft">(Черновик)</span>
+          </div>
+          <div class="module__content module__content--draft">
+            <div class="lesson-item lesson-item--add">➕ Добавить видео (ссылка / загрузка)</div>
+            <div class="lesson-item lesson-item--add">➕ Добавить тест (конструктор)</div>
+          </div>
+        </div>
+        <div class="content-types">
+          <div class="content-types__label">
+            <img src="icon/Vector — копия 4.png" alt="">
+            <span>Выберите тип контента для урока</span>
+          </div>
+          <div class="content-types__grid">
+            <div class="content-type-card"><div class="content-type-card__title">Видео</div><div class="content-type-card__desc">ссылка / mp4</div></div>
+            <div class="content-type-card"><div class="content-type-card__title">Текст</div><div class="content-type-card__desc">WYSIWYG</div></div>
+            <div class="content-type-card"><div class="content-type-card__title">Тест</div><div class="content-type-card__desc">один/множеств</div></div>
+            <div class="content-type-card"><div class="content-type-card__title">Файл</div><div class="content-type-card__desc">PDF, XLSX</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Расписание -->
+      <section class="card">
+        <div class="card__header">
+          <img src="icon/Vector — копия 3.png" alt="">
+          <h2 class="card__title">Расписание и уведомления</h2>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead class="table__head">
+              <tr><th class="table__header">Событие</th><th class="table__header">Дата</th><th class="table__header">Уведомление</th><th class="table__header">Статус</th><th class="table__header"></th></tr>
+            </thead>
+            <tbody>
+              <tr class="table__row"><td class="table__cell">Старт курса (AI-24-06)</td><td class="table__cell">15.05.2026</td><td class="table__cell">За 1 день</td><td class="table__cell"><span class="status-badge">Настроено</span></td><td class="table__cell"><button class="icon-button">✏️</button></td></tr>
+              <tr class="table__row"><td class="table__cell">Дедлайн Модуля 2</td><td class="table__cell">01.06.2026</td><td class="table__cell">За 3 дня</td><td class="table__cell"><span class="status-badge status-badge--warning">Не настроено</span></td><td class="table__cell"><button class="icon-button">⚙️</button></td></tr>
+              <tr class="table__row"><td class="table__cell">Открытие теста</td><td class="table__cell">05.06.2026</td><td class="table__cell">После окончания модуля</td><td class="table__cell"><span class="status-badge">Настроено</span></td><td class="table__cell"><button class="icon-button">✏️</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top: 30px;">
+          <span class="badge badge--outline">🔔Автоматическая рассылка</span>
+          <span class="badge badge--outline">Добавить событие +</span>
+        </div>
+      </section>
+
+      <!-- Библиотека -->
+      <section class="card">
+        <div class="card__header">
+          <img src="icon/library 1.png" alt="">
+          <h2 class="card__title">Библиотека материалов</h2>
+        </div>
+        <div class="library-search">
+          <input class="search-input" type="search" placeholder="🔎Поиск по библиотеке">
+          <button class="btn-upload">+ Загрузить материал</button>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead class="table__head">
+              <tr><th class="table__header">Название</th><th class="table__header">Тип</th><th class="table__header">Автор</th><th class="table__header">Использовано</th><th class="table__header"></th></tr>
+            </thead>
+            <tbody>
+              <tr class="table__row"><td class="table__cell">Основы Python Часть 1</td><td class="table__cell">Видео</td><td class="table__cell">А Захаров</td><td class="table__cell">3 курса</td><td class="table__cell"><button class="attach-button">Прикрепить +</button></td></tr>
+              <tr class="table__row"><td class="table__cell">Гайд по Git</td><td class="table__cell">Текст</td><td class="table__cell">М Лединский</td><td class="table__cell">2 курса</td><td class="table__cell"><button class="attach-button">Прикрепить +</button></td></tr>
+              <tr class="table__row"><td class="table__cell">Тест на логику</td><td class="table__cell">Текст</td><td class="table__cell">Е Заблудный</td><td class="table__cell">1 курс</td><td class="table__cell"><button class="attach-button">Прикрепить +</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="library-footer">💡 Хранилище готовых лекций, видео, тестов — можно быстро добавить в любой курс</p>
+      </section>
+
+      <!-- Группы -->
+      <section class="card">
+        <div class="card__header">
+          <img src="icon/Vector-2 — копия.png" alt="">
+          <h2 class="card__title">Группы и студенты</h2>
+        </div>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead class="table__head">
+              <tr><th class="table__header">Группа</th><th class="table__header">Курс</th><th class="table__header">Преподаватель</th><th class="table__header">Студентов</th><th class="table__header">Статус</th></tr>
+            </thead>
+            <tbody>
+              <tr class="table__row"><td class="table__cell">AI-24-06</td><td class="table__cell">AI & Machine Learning</td><td class="table__cell">Антон Захаров</td><td class="table__cell">34</td><td class="table__cell"><span class="status-badge">Активна</span></td></tr>
+              <tr class="table__row"><td class="table__cell">DEV-24-05</td><td class="table__cell">Full-Stack</td><td class="table__cell">Макар Лединский</td><td class="table__cell">27</td><td class="table__cell"><span class="status-badge status-badge--warning">Набор</span></td></tr>
+              <tr class="table__row"><td class="table__cell">DS-25-01</td><td class="table__cell">Data Science</td><td class="table__cell">Евгений Заблудный</td><td class="table__cell">42</td><td class="table__cell"><span class="status-badge">Активна</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="import-block">
+          <span class="import-block__label">Импорт студентов:</span>
+          <input class="import-block__input" type="text" placeholder="Выберете файл csv или xlsx">
+          <button class="import-block__button">Загрузить</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__columns">
+        <div class="footer__brand">
+          <div class="footer__brand-title">GetSmart</div>
+          <div class="footer__brand-desc">Образовательная платформа нового поколения. Мы меняем подход к обучению, делая его доступным, интерактивным и эффективным.</div>
+        </div>
+        <div>
+          <div class="footer__links-title">Быстрые ссылки</div>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="main_page.html" style="color:inherit; text-decoration:none;">Главная</a></li>
+            <li class="footer__links-item"><a href="main_page.html#catalog" style="color:inherit; text-decoration:none;">Каталог курсов</a></li>
+            <li class="footer__links-item"><a href="main_page.html#faq" style="color:inherit; text-decoration:none;">FAQ</a></li>
+            <li class="footer__links-item"><a href="main_page.html#contacts" style="color:inherit; text-decoration:none;">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer__subscribe">
+          <div class="footer__subscribe-title">Подписка на новости</div>
+          <div class="footer__subscribe-text">Получайте актуальные новости и специальные предложения</div>
+          <div class="footer__form">
+            <input type="email" class="footer__input" placeholder="Ваш email..">
+            <button class="footer__button">Подписаться</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__copyright">© 2026 GetSmart. Все права защищены. Образовательная лицензия №123456</div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card" id="authModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Vector.png" alt="">
+      </div>
+      <h2>Вход в личный кабинет</h2>
+      <div class="tabs">
+        <button class="tab active" id="tab-login" onclick="switchTab('login')">Вход</button>
+        <button class="tab" id="tab-reg" onclick="switchTab('reg')">Регистрация</button>
+      </div>
+      <div class="form" id="form-login">
+        <input type="email" id="login-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="login-pass" placeholder="Введите пароль..." autocomplete="current-password">
+        <div class="msg" id="login-msg"></div>
+        <button class="btn" onclick="doLogin()">Войти</button>
+      </div>
+      <div class="form hidden" id="form-reg">
+        <input type="text" id="reg-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="reg-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="reg-pass" placeholder="Придумайте пароль..." autocomplete="new-password">
+        <select id="reg-role">
+          <option value="student">Студент</option>
+          <option value="teacher">Преподаватель</option>
+          <option value="admin">Администратор</option>
+        </select>
+        <div class="msg" id="reg-msg"></div>
+        <button class="btn" onclick="doRegister()">Зарегистрироваться</button>
+      </div>
+    </div>
+
+    <div class="modal-card" id="supportModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Group.png" alt="">
+      </div>
+      <h2>Служба поддержки</h2>
+      <div class="form">
+        <input type="text" id="sup-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="sup-email" placeholder="Введите email..." autocomplete="email">
+        <textarea id="sup-text" placeholder="Введите текст..."></textarea>
+        <div class="msg" id="sup-msg"></div>
+        <button class="btn" onclick="doSupport()">Отправить</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalToast"></div>
+
+  <script src="js/modal.js"></script>
+</body>
+</html>

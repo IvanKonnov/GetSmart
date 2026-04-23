@@ -1,0 +1,275 @@
+/* ===== ОБЩИЕ ПЕРЕМЕННЫЕ И СБРОСЫ ===== */
+:root {
+  /* Основная палитра GetSmart */
+  --color-bg: #f3e8ff;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-primary: #6e11b0;
+  --color-primary-light: #c27aff;
+  --color-gray-dark: #4a5565;
+  --color-gray: #6a7282;
+  --color-gray-light: #d1d5dc;
+  --gradient-primary: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 100%);
+  --gradient-reverse: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  --border-radius-card: 42px;
+  --border-radius-sm: 16px;
+  --font-family: 'Inter', sans-serif;
+  --container-padding: clamp(16px, 5vw, 80px);
+  --gap-large: clamp(20px, 4vw, 60px);
+
+  /* Для модальных окон (Nunito) */
+  --purple: #7c22e4;
+  --purple-mid: #9b3ff5;
+  --purple-dark: #5a16b0;
+  --purple-pale: #ede9fe;
+  --purple-border: #c4b5fd;
+  --gray-bg: #d9d9d9;
+  --text: #1a1a2e;
+  --text-muted: #9095a0;
+  --inp-border: #e2e2e2;
+  --inp-focus: #7c22e4;
+  --radius-card: 20px;
+  --radius-btn: 999px;
+  --radius-inp: 11px;
+  --shadow-card: 0 8px 32px rgba(100,40,200,.10), 0 1.5px 4px rgba(0,0,0,.06);
+  --red: #ef4444;
+  --green: #16a34a;
+  --transition: .18s cubic-bezier(.4,0,.2,1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  color: var(--color-black);
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  width: 100%;
+}
+
+.section-full {
+  width: 100%;
+}
+
+.section-full .container {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.text-gradient {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gradient-primary);
+  border: none;
+  border-radius: 60px;
+  padding: 16px 40px;
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+  box-shadow: 0 10px 20px rgba(110, 17, 176, 0.15);
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: none;
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.section-title {
+  font-size: clamp(40px, 7vw, 64px);
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+/* ===== МОДАЛЬНЫЕ ОКНА (общие стили) ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  font-family: 'Nunito', sans-serif;
+}
+.modal-overlay.active { display: flex; }
+
+.modal-card {
+  background: var(--color-white);
+  border-radius: 28px;
+  padding: 2rem 1.8rem 2rem;
+  width: 380px;
+  max-width: 96vw;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(90,22,176,.25);
+  animation: modalFade .25s;
+  font-family: 'Nunito', sans-serif;
+}
+@keyframes modalFade { from { opacity:0; transform:scale(.94); } to { opacity:1; transform:none; } }
+
+.modal-close {
+  position: absolute;
+  top: 12px; right: 16px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+.modal-close:hover { color: var(--purple); transform: scale(1.1); }
+
+.modal-card .card-icon { color: var(--purple); margin-bottom: .1rem; }
+.modal-card .card-icon svg { display:block; margin:0 auto; }
+.modal-card h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  text-align: center;
+  margin: 12px 0 16px;
+}
+.modal-card .tabs {
+  display: flex;
+  gap: .5rem;
+  width: 100%;
+}
+.modal-card .tab {
+  flex: 1;
+  padding: .5rem .4rem;
+  border-radius: 10px;
+  border: 1.8px solid var(--purple-border);
+  background: transparent;
+  color: var(--purple);
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: .88rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.modal-card .tab.active {
+  background: var(--purple);
+  color: #fff;
+  border-color: var(--purple);
+}
+.modal-card .form {
+  display: flex;
+  flex-direction: column;
+  gap: .62rem;
+  width: 100%;
+}
+.modal-card .form.hidden { display: none !important; }
+.modal-card input, .modal-card select, .modal-card textarea {
+  width: 100%;
+  padding: .58rem .85rem;
+  border: 1.5px solid var(--inp-border);
+  border-radius: var(--radius-inp);
+  font-family: 'Nunito', sans-serif;
+  font-size: .875rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.modal-card input:focus, .modal-card select:focus, .modal-card textarea:focus {
+  border-color: var(--inp-focus);
+  box-shadow: 0 0 0 3px rgba(124,34,228,.12);
+}
+.modal-card input.invalid, .modal-card select.invalid, .modal-card textarea.invalid {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px rgba(239,68,68,.1);
+}
+.modal-card select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%239095a0' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right .8rem center;
+}
+.modal-card textarea { resize: vertical; min-height: 86px; }
+.modal-card .btn {
+  align-self: center;
+  padding: .6rem 2.4rem;
+  border-radius: var(--radius-btn);
+  border: none;
+  background: linear-gradient(135deg, var(--purple-mid), var(--purple-dark));
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: .95rem;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: .2rem;
+}
+.modal-card .btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.modal-card .msg {
+  font-size: .8rem;
+  font-weight: 700;
+  text-align: center;
+  padding: .42rem .6rem;
+  border-radius: 8px;
+  display: none;
+}
+.modal-card .msg.ok  { display:block; background:#dcfce7; color:var(--green); }
+.modal-card .msg.err { display:block; background:#fee2e2; color:var(--red);   }
+
+#modalToast {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: var(--purple-dark);
+  color: #fff;
+  padding: .7rem 1.6rem;
+  border-radius: 999px;
+  font-size: .875rem;
+  font-weight: 700;
+  box-shadow: 0 4px 20px rgba(90,22,176,.35);
+  transition: transform .3s cubic-bezier(.34,1.56,.64,1), opacity .3s;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2000;
+  white-space: nowrap;
+}
+/* Общие стили для шапки в личных кабинетах */
+.header__user {
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 500;
+  color: var(--color-gray-dark);
+  margin-right: 15px;
+  white-space: nowrap;
+}
+#modalToast.show { transform: translateX(-50%) translateY(0); opacity: 1; }

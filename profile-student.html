@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Профиль студента — GetSmart</title>
+  <!-- Шрифты -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Стили -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/profile-student.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <div class="header__logo text-gradient">GetSmart</div>
+      <nav class="header__nav">
+        <a href="main_page.html" class="header__nav-link">Главная</a>
+        <a href="main_page.html#catalog" class="header__nav-link">Каталог</a>
+        <a href="main_page.html#faq" class="header__nav-link">FAQ</a>
+        <a href="main_page.html#contacts" class="header__nav-link">Контакты</a>
+      </nav>
+      <div class="header__auth">
+        <span class="header__user">Александр Смирнов</span>
+        <a class="header__auth-btn btn-outline" href="main_page.html">Выйти</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Карточка профиля -->
+    <section class="profile-card">
+      <div class="profile-card__avatar" role="img" aria-label="Аватар"><img src="img/image 17.png" alt=""></div>
+      <div class="profile-card__info">
+        <h1 class="profile-card__name">Александр Смирнов</h1>
+        <p class="profile-card__role">Студент 3 курса, группа ИС-31</p>
+      </div>
+    </section>
+
+    <div class="two-columns">
+      <!-- Левая колонка -->
+      <div class="left-column">
+        <!-- Мои курсы -->
+        <section class="courses">
+          <div class="courses__header">
+            <div class=""><img src="icon/book-fill 1.png" alt=""></div>
+            <h2 class="courses__title">Мои курсы</h2>
+          </div>
+          <div class="courses__card">
+            <h3 class="courses__card-title">AI &amp; Machine Learning</h3>
+            <div class="courses__progress-bar"><div class="courses__progress-fill" style="width:45%"></div></div>
+            <div class="courses__meta">
+              <span class="courses__status">Модуль 3 из 10 • 45%</span>
+              <div class="courses__time"><div class="courses__time-icon"></div><span>62ч осталось</span></div>
+            </div>
+          </div>
+          <div class="courses__card">
+            <h3 class="courses__card-title">Full-Stack Development</h3>
+            <div class="courses__progress-bar"><div class="courses__progress-fill" style="width:62%"></div></div>
+            <div class="courses__meta">
+              <span class="courses__status">Модуль 5 из 12 • 62%</span>
+              <div class="courses__time"><div class="courses__time-icon"></div><span>38ч осталось</span></div>
+            </div>
+          </div>
+          <div class="courses__card">
+            <h3 class="courses__card-title">UX/UI Design Pro</h3>
+            <div class="courses__progress-bar"><div class="courses__progress-fill" style="width:100%"></div></div>
+            <div class="courses__meta"><span class="courses__status">100% • Сертификат получен</span></div>
+          </div>
+        </section>
+
+        <!-- Учебный план -->
+        <section class="studyplan">
+          <div class="studyplan__header">
+            <div><img src="icon/study-2 1.png" alt=""></div>
+            <h2 class="studyplan__title">Учебный план: AI &amp; ML</h2>
+          </div>
+          <div class="studyplan__module">
+            <h3 class="studyplan__module-title">Модуль 1: Основы Python для Data Science</h3>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Лекция: Введение в NumPy (видео 45мин)</span></div>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Текст: Pandas для анализа данных</span></div>
+          </div>
+          <div class="studyplan__module">
+            <h3 class="studyplan__module-title">Модуль 2: ML алгоритмы</h3>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Видео: Линейная регрессия</span></div>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Тест: Основы ML (5 вопросов)</span></div>
+          </div>
+          <div class="studyplan__module">
+            <h3 class="studyplan__module-title">Модуль 3: Нейронные сети</h3>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Лекция: Введение в нейросети (пройдено)</span></div>
+            <div class="module-lesson"><div class="module-lesson__checkbox"></div><span class="module-lesson__text">Практика: TensorFlow начало</span></div>
+          </div>
+        </section>
+
+        <!-- Задания -->
+        <section class="tasks">
+          <div class="tasks__header">
+            <div class="tasks__icon"><img src="icon/Vector — копия.png" alt=""></div>
+            <h2 class="tasks__title">Задания &amp; Домашние работы</h2>
+          </div>
+          <div class="task-item">
+            <div class="task-item__info"><span class="task-item__title">Линейная регрессия</span><br><span class="task-item__course">AI&amp;ML</span></div>
+            <div class="task-item__deadline">Дедлайн: 18 марта 2026</div>
+            <div class="task-status task-status--overdue">Просрочено</div>
+            <button class="task-attach">Прикрепить</button>
+          </div>
+          <div class="task-item">
+            <div class="task-item__info"><span class="task-item__title">Кластеризация данных</span><br><span class="task-item__course">AI&amp;ML</span></div>
+            <div class="task-item__deadline">Дедлайн: 25 марта 2026</div>
+            <div class="task-status task-status--pending">Ожидает</div>
+            <button class="task-attach">Прикрепить</button>
+          </div>
+          <div class="task-item">
+            <div class="task-item__info"><span class="task-item__title">FullStack: React проект</span><br><span class="task-item__course">Full-Stack</span></div>
+            <div class="task-item__deadline">Дедлайн: 1 апреля 2026</div>
+            <div class="task-status task-status--new">Новое</div>
+            <button class="task-attach">Прикрепить</button>
+          </div>
+          <div class="task-item">
+            <div class="task-item__info"><span class="task-item__title">Python для Data Science</span><br><span class="task-item__course">Python</span></div>
+            <div class="task-item__deadline">Дедлайн: 2 апреля 2026</div>
+            <div class="task-status task-status--new">Новое</div>
+            <button class="task-attach">Прикрепить</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Правая колонка -->
+      <div class="right-column">
+        <!-- Дедлайны -->
+        <div class="deadlines">
+          <h3 class="deadlines__title">Дедлайны</h3>
+          <div class="calendar">
+            <div class="calendar__month">Апрель 2026</div>
+            <div class="calendar__weekdays">
+              <div class="calendar__weekday">Пн</div><div class="calendar__weekday">Вт</div><div class="calendar__weekday">Ср</div>
+              <div class="calendar__weekday">Чт</div><div class="calendar__weekday">Пт</div><div class="calendar__weekday">Сб</div><div class="calendar__weekday">Вс</div>
+            </div>
+            <div class="calendar__days">
+              <div class="calendar__day calendar__day--inactive">30</div><div class="calendar__day calendar__day--inactive">31</div>
+              <div class="calendar__day">1</div><div class="calendar__day">2</div><div class="calendar__day">3</div>
+              <div class="calendar__day calendar__day--weekend">4</div><div class="calendar__day calendar__day--weekend">5</div>
+              <div class="calendar__day">6</div><div class="calendar__day">7</div><div class="calendar__day">8</div>
+              <div class="calendar__day">9</div><div class="calendar__day">10</div><div class="calendar__day calendar__day--weekend">11</div><div class="calendar__day calendar__day--weekend">12</div>
+              <div class="calendar__day">13</div><div class="calendar__day">14</div><div class="calendar__day">15</div>
+              <div class="calendar__day">16</div><div class="calendar__day calendar__day--overdue">17</div><div class="calendar__day calendar__day--weekend">18</div><div class="calendar__day calendar__day--weekend">19</div>
+              <div class="calendar__day">20</div><div class="calendar__day">21</div><div class="calendar__day">22</div>
+              <div class="calendar__day calendar__day--completed">23</div><div class="calendar__day">24</div><div class="calendar__day calendar__day--weekend">25</div><div class="calendar__day calendar__day--weekend">26</div>
+              <div class="calendar__day">27</div><div class="calendar__day">28</div><div class="calendar__day">29</div>
+              <div class="calendar__day">30</div><div class="calendar__day calendar__day--inactive">1</div><div class="calendar__day calendar__day--weekend">2</div><div class="calendar__day calendar__day--weekend">3</div>
+            </div>
+          </div>
+          <div class="deadlines__list">
+            <div class="deadline-item">🟥 Просрочено: Линейная регрессия</div>
+            <div class="deadline-item">🟩 React проект</div>
+          </div>
+        </div>
+
+        <!-- Оценки -->
+        <div class="grades">
+          <h3 class="grades__title">Оценки и рейтинг</h3>
+          <div class="grades__average">Средний балл: 4,75/5</div>
+          <table class="grades__table">
+            <thead><tr><th>Задание</th><th>Оценка</th><th>Комментарий</th></tr></thead>
+            <tbody>
+              <tr><td>Python Основы</td><td>5</td><td>Чистота кода отличная</td></tr>
+              <tr><td>Введение в ML тест</td><td>4</td><td>Повторите метрики</td></tr>
+              <tr><td>EDA проект</td><td>5</td><td>Отличное решение</td></tr>
+            </tbody>
+          </table>
+          <div class="grades__teacher">Преподаватель: Антон Захаров</div>
+        </div>
+
+        <!-- Чат -->
+        <div class="chat">
+          <div class="chat__header">
+            <div><img src="icon/Group — копия.png" alt=""></div>
+            <h3 class="chat__title">Чат поддержки</h3>
+          </div>
+          <div class="chat__messages">
+            <div class="chat-message"><strong>Антон (преподаватель):</strong> Здравствуйте! Есть вопросы по ML?</div>
+            <div class="chat-message"><strong>Вы:</strong> Когда будут результаты теста?</div>
+            <div class="chat-message"><strong>Антон:</strong> В пятницу, проверяю работы</div>
+          </div>
+          <div class="chat__form">
+            <input type="text" class="chat__input" placeholder="Напишите сообщение..">
+            <button class="chat__button">Отправить</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__columns">
+        <div class="footer__brand">
+          <div class="footer__brand-title">GetSmart</div>
+          <div class="footer__brand-desc">Образовательная платформа нового поколения. Мы меняем подход к обучению, делая его доступным, интерактивным и эффективным.</div>
+        </div>
+        <div>
+          <div class="footer__links-title">Быстрые ссылки</div>
+          <ul class="footer__links-list">
+            <li class="footer__links-item"><a href="main_page.html" style="color:inherit; text-decoration:none;">Главная</a></li>
+            <li class="footer__links-item"><a href="main_page.html#catalog" style="color:inherit; text-decoration:none;">Каталог курсов</a></li>
+            <li class="footer__links-item"><a href="main_page.html#faq" style="color:inherit; text-decoration:none;">FAQ</a></li>
+            <li class="footer__links-item"><a href="main_page.html#contacts" style="color:inherit; text-decoration:none;">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer__subscribe">
+          <div class="footer__subscribe-title">Подписка на новости</div>
+          <div class="footer__subscribe-text">Получайте актуальные новости и специальные предложения</div>
+          <div class="footer__form">
+            <input type="email" class="footer__input" placeholder="Ваш email..">
+            <button class="footer__button">Подписаться</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__copyright">© 2026 GetSmart. Все права защищены. Образовательная лицензия №123456</div>
+    </div>
+  </footer>
+
+  <!-- Модальные окна -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card" id="authModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Vector.png" alt="">
+      </div>
+      <h2>Вход в личный кабинет</h2>
+      <div class="tabs">
+        <button class="tab active" id="tab-login" onclick="switchTab('login')">Вход</button>
+        <button class="tab" id="tab-reg" onclick="switchTab('reg')">Регистрация</button>
+      </div>
+      <div class="form" id="form-login">
+        <input type="email" id="login-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="login-pass" placeholder="Введите пароль..." autocomplete="current-password">
+        <div class="msg" id="login-msg"></div>
+        <button class="btn" onclick="doLogin()">Войти</button>
+      </div>
+      <div class="form hidden" id="form-reg">
+        <input type="text" id="reg-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="reg-email" placeholder="Введите email..." autocomplete="email">
+        <input type="password" id="reg-pass" placeholder="Придумайте пароль..." autocomplete="new-password">
+        <select id="reg-role">
+          <option value="student">Студент</option>
+          <option value="teacher">Преподаватель</option>
+          <option value="admin">Администратор</option>
+        </select>
+        <div class="msg" id="reg-msg"></div>
+        <button class="btn" onclick="doRegister()">Зарегистрироваться</button>
+      </div>
+    </div>
+
+    <div class="modal-card" id="supportModal" style="display: none;">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="card-icon" aria-hidden="true">
+        <img src="icon/Group.png" alt="">
+      </div>
+      <h2>Служба поддержки</h2>
+      <div class="form">
+        <input type="text" id="sup-name" placeholder="Введите имя..." autocomplete="name">
+        <input type="email" id="sup-email" placeholder="Введите email..." autocomplete="email">
+        <textarea id="sup-text" placeholder="Введите текст..."></textarea>
+        <div class="msg" id="sup-msg"></div>
+        <button class="btn" onclick="doSupport()">Отправить</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalToast"></div>
+
+  <script src="js/modal.js"></script>
+</body>
+</html>

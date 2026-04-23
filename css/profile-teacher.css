@@ -1,0 +1,506 @@
+/* ===== ШАПКА ===== */
+.header {
+  background: var(--color-white);
+  width: 100%;
+}
+.header__container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 20px var(--container-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.header__logo {
+  font-size: clamp(32px, 6vw, 46px);
+  font-weight: 700;
+}
+.header__nav {
+  display: flex;
+  gap: clamp(20px, 4vw, 48px);
+  flex-wrap: wrap;
+}
+.header__nav-link {
+  font-size: clamp(20px, 4vw, 28px);
+  font-weight: 400;
+  color: #4a5565;
+  text-decoration: none;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+.header__nav-link:hover {
+  color: var(--color-primary);
+}
+.header__auth {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header__user {
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 500;
+  color: var(--color-gray-dark);
+  white-space: nowrap;
+}
+.header__auth-btn {
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 500;
+  padding: 10px 24px;
+  border-radius: 40px;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+.main-content {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 60px var(--container-padding) 0;
+}
+
+/* Единая карточка профиля */
+.profile-card {
+  background: #ffffff;
+  border-radius: 26px;
+  display: flex;
+  align-items: center;
+  gap: clamp(30px, 5vw, 64px);
+  padding: 35px 64px;
+  margin-bottom: 60px;
+}
+.profile-card__avatar {
+  width: 180px;
+  height: 180px;
+  background: #d9c2ff;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.profile-card__info {
+  flex: 1;
+}
+.profile-card__name {
+  font-size: clamp(36px, 5vw, 48px);
+  font-weight: 700;
+  color: #3c0366;
+  margin-bottom: 20px;
+}
+.profile-card__role {
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 400;
+  color: #6a7282;
+}
+
+/* Сетка новостей и отчёта */
+.dashboard-grid {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+.card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 42px;
+  padding: 46px 50px;
+  display: flex;
+  flex-direction: column;
+}
+.card__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 50px;
+}
+.card__icon {
+  width: 60px;
+  height: 60px;
+  background: #d9c2ff;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.card__title {
+  font-size: clamp(32px, 6vw, 46px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.news-item {
+  background: #f3e8ff;
+  border-radius: 24px;
+  padding: 24px 32px;
+}
+.news-item__date {
+  font-size: clamp(18px, 3vw, 24px);
+  color: #9810fa;
+  margin-bottom: 10px;
+}
+.news-item__text {
+  font-size: clamp(20px, 3vw, 24px);
+  font-weight: 700;
+}
+.report-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.report-item {
+  background: #f3e8ff;
+  border-radius: 24px;
+  padding: 18px 32px;
+}
+.report-item__label {
+  font-size: clamp(20px, 3vw, 24px);
+  font-weight: 700;
+}
+.report-item__value {
+  font-size: clamp(20px, 3vw, 24px);
+  color: #9810fa;
+  margin-top: 10px;
+}
+
+/* Группы */
+.groups-section {
+  background: #ffffff;
+  border-radius: 42px;
+  padding: 52px 72px;
+  margin-bottom: 60px;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 46px;
+}
+.section-header__icon {
+  width: 80px;
+  height: 58px;
+  background: #d9c2ff;
+  flex-shrink: 0;
+}
+.section-header__title {
+  font-size: clamp(32px, 6vw, 46px);
+  font-weight: 700;
+}
+.group-cards {
+  display: flex;
+  gap: 33px;
+  flex-wrap: wrap;
+}
+.group-card {
+  flex: 1 1 250px;
+  background: #f3e8ff;
+  border-radius: 20px;
+  padding: 45px 33px;
+}
+.group-card__name {
+  font-size: clamp(24px, 4vw, 32px);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.group-card__meta {
+  font-size: clamp(18px, 3vw, 24px);
+  margin-bottom: 35px;
+}
+.progress {
+  margin-bottom: 22px;
+}
+.progress__info {
+  display: flex;
+  justify-content: space-between;
+  font-size: clamp(16px, 2.5vw, 20px);
+  margin-bottom: 4px;
+}
+.progress__bar {
+  height: 8px;
+  background: #d1d5dc;
+  border-radius: 100px;
+}
+.progress__fill {
+  height: 100%;
+  background: #6e11b0;
+  border-radius: 100px;
+}
+.group-card__link {
+  font-size: clamp(20px, 3vw, 24px);
+  color: #c27aff;
+  text-decoration: none;
+}
+
+/* Ожидают проверки и аналитика */
+.row-split {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+.pending-block, .analytics-block {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 42px;
+  padding: 46px 40px;
+}
+.pending-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.pending-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3e8ff;
+  border-radius: 24px;
+  padding: 20px 32px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.pending-item__info {
+  flex: 1;
+}
+.pending-item__student {
+  font-size: clamp(18px, 3vw, 24px);
+}
+.pending-item__work {
+  font-size: clamp(14px, 2.5vw, 16px);
+  margin-top: 6px;
+}
+.btn {
+  padding: 8px 35px;
+  background: linear-gradient(135deg, #c27aff, #8200db);
+  border: none;
+  border-radius: 10px;
+  font-size: clamp(16px, 2.5vw, 20px);
+  color: #ffffff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.analytics-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.analytics-summary__stats {
+  font-size: clamp(16px, 2.5vw, 20px);
+  line-height: 1.3;
+}
+.dropdown {
+  width: 100%;
+  max-width: 361px;
+  height: 41px;
+  background: #f3e8ff;
+  border: 1px solid #6a7282;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-size: 16px;
+}
+.debtors-title {
+  font-size: clamp(24px, 4vw, 32px);
+  margin: 30px 0 22px;
+}
+.debtors-table__header {
+  display: flex;
+  justify-content: space-between;
+  font-size: clamp(18px, 3vw, 24px);
+  margin-bottom: 12px;
+}
+.debtors-table__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 2px solid #6a7282;
+  font-size: clamp(18px, 3vw, 24px);
+}
+
+/* Журнал */
+.journal-section {
+  background: #ffffff;
+  border-radius: 42px;
+  padding: 68px;
+  margin-bottom: 60px;
+}
+.journal-table {
+  width: 100%;
+  overflow-x: auto;
+}
+.journal-table__head {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 2fr 1.2fr 0.5fr 1fr;
+  gap: 20px;
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 700;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #6a7282;
+  margin-bottom: 8px;
+  min-width: 900px;
+}
+.journal-table__row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 2fr 1.2fr 0.5fr 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 19px 0;
+  border-bottom: 2px solid #6a7282;
+  font-size: clamp(18px, 3vw, 24px);
+  min-width: 900px;
+}
+.status-badge {
+  display: inline-block;
+  padding: 3px 15px;
+  border-radius: 200px;
+  font-size: 16px;
+  text-align: center;
+  background: #7bf1a8;
+  white-space: nowrap;
+}
+.status-badge--pending {
+  background: #fff085;
+}
+.status-badge--rework {
+  background: #ffa2a2;
+}
+.btn--small {
+  font-size: 16px;
+  padding: 10px 20px;
+  border-radius: 100px;
+  background: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  cursor: pointer;
+  white-space: nowrap;
+  justify-self: start;
+}
+
+/* Футер */
+.footer {
+  background: #000;
+  width: 100%;
+  margin-top: auto;
+}
+.footer__container {
+  width: 100%;
+  padding: 40px var(--container-padding) 30px;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+.footer__columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.footer__brand {
+  flex: 1.5;
+  min-width: 250px;
+}
+.footer__brand-title, .footer__links-title, .footer__subscribe-title {
+  font-size: clamp(20px, 4vw, 24px);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+.footer__brand-desc, .footer__links-item, .footer__subscribe-text {
+  font-size: clamp(16px, 3vw, 20px);
+  font-weight: 400;
+  color: var(--color-gray);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.footer__links-list {
+  list-style: none;
+}
+.footer__subscribe {
+  flex: 1.2;
+  min-width: 250px;
+}
+.footer__form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.footer__input {
+  flex: 1;
+  min-width: 120px;
+  height: 52px;
+  border: 4px solid var(--color-gray);
+  border-radius: var(--border-radius-sm);
+  background: transparent;
+  padding: 0 15px;
+  color: var(--color-gray);
+}
+.footer__button {
+  width: clamp(160px, 25vw, 260px);
+  height: 52px;
+  background: var(--gradient-primary);
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(18px, 3vw, 24px);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.footer__divider {
+  width: 100%;
+  height: 2px;
+  background: white;
+  border-radius: 100px;
+  margin: 20px 0;
+}
+.footer__copyright {
+  text-align: center;
+  font-size: clamp(16px, 3vw, 24px);
+  font-weight: 400;
+  color: rgb(250, 245, 255);
+}
+
+/* Адаптив */
+@media (max-width: 1200px) {
+  .dashboard-grid, .row-split {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .groups-section, .journal-section {
+    padding: 40px 30px;
+  }
+}
+@media (max-width: 768px) {
+  .header__container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .header__nav {
+    justify-content: center;
+  }
+  .header__auth {
+    justify-content: center;
+  }
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .card {
+    padding: 30px 20px;
+  }
+  .journal-table__head, .journal-table__row {
+    display: block;
+  }
+  .journal-table__head span, .journal-table__row span {
+    display: inline-block;
+    margin-right: 10px;
+  }
+  .footer__columns {
+    flex-direction: column;
+  }
+}
